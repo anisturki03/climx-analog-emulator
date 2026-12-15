@@ -1,0 +1,7 @@
+numpy
+pandas
+pyarrow
+xarray
+netCDF4
+h5py
+huggingface_hub

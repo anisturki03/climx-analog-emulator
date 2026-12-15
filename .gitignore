@@ -1,0 +1,8 @@
+__pycache__/
+*.nc
+*.npy
+*.npz
+*.parquet
+climx_lite/
+fullres_cache/
+.ipynb_checkpoints/
